@@ -113,11 +113,11 @@ graph LR
 
 | Technical Core | Score | Grade |
 |:---|:---:|:---:|
-| Data Structures & Algorithms | **9.8** | ⭐ A |
-| Discrete Mathematics | **9.8** | ⭐ A |
-| Software Engineering | **9.8** | ⭐ A |
-| Probability & Statistics | **9.3** | ⭐ A |
-| Windows Programming | **9.3** | ⭐ A |
+| Data Structures & Algorithms | **10.0** | ⭐ A |
+| Discrete Mathematics | **10.0** | ⭐ A |
+| Software Engineering | **10.0** | ⭐ A |
+| Probability & Statistics | **9.5** | ⭐ A |
+| Windows Programming | **9.5** | ⭐ A |
 | Computer Networking | **9.0** | ⭐ A |
 | Information Security | **8.5** | ⭐ A |
 
@@ -127,7 +127,7 @@ graph LR
 | Applied & Research | Score | Grade |
 |:---|:---:|:---:|
 | Applied Psychology | **8.8** | ⭐ A |
-| Artificial Intelligence | **8.3** | B+ |
+| Artificial Intelligence | **8.5** | B+ |
 | Programming Techniques | **8.3** | B+ |
 | Computer Architecture | **8.3** | B+ |
 | OOP (Java) | **7.8** | B+ |
