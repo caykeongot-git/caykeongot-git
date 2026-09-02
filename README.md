@@ -22,10 +22,6 @@
   <img src="https://komarev.com/ghpvc/?username=caykeongot-git&label=VISITORS&color=e94560&style=for-the-badge" />
 </p>
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=caykeongot-git&theme=radical&no-frame=true&no-bg=true&margin-w=10&column=7" />
-</div>
-
 ---
 
 ## 🧬 About
