@@ -1,6 +1,6 @@
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--                    MOSHI — GITHUB PROFILE                     -->
-<!--        © 2025 Nguyen Dinh An Ninh. All rights reserved.       -->
+<!--        © 2025 Moshi Moshi. All rights reserved.       -->
 <!--   Original design. Please create your own, don't copy mine.   -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
@@ -15,9 +15,9 @@
 <br>
 
 <p align="center">
-  <a href="mailto:ninhza2005@gmail.com"><img src="https://img.shields.io/badge/%E2%9C%89_ninhza2005@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>&nbsp;
+  <a href="mailto:aloalo123lol@gmail.com"><img src="https://img.shields.io/badge/%E2%9C%89_aloalo123lol@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>&nbsp;
   <a href="https://github.com/caykeongot-git"><img src="https://img.shields.io/badge/GitHub-caykeongot--git-181717?style=for-the-badge&logo=github&logoColor=white" /></a>&nbsp;
-  <img src="https://img.shields.io/badge/GPA-3.33%2F4.0-e94560?style=for-the-badge" />&nbsp;
+  <img src="https://img.shields.io/badge/GPA-3.85%2F4.0-e94560?style=for-the-badge" />&nbsp;
   <img src="https://img.shields.io/badge/100%2B_Credits-Completed-0f3460?style=for-the-badge" />&nbsp;
   <img src="https://komarev.com/ghpvc/?username=caykeongot-git&label=VISITORS&color=e94560&style=for-the-badge" />
 </p>
@@ -30,7 +30,7 @@
 
 ## 🧬 About
 
-**Nguyen Dinh An Ninh** — alias **Moshi**. 3rd-year Information Technology student specializing in **Network Security**. I break systems to understand them, then build them back stronger.
+**Moshi Moshi** — alias **Moshi**. 3rd-year Information Technology student specializing in **Network Security**. I break systems to understand them, then build them back stronger.
 
 🔴 **Offensive Security** — Pentesting, Exploit Development, Reverse Engineering
 
@@ -139,7 +139,7 @@ graph LR
 
 <div align="center">
   <br>
-  <img src="https://img.shields.io/badge/GPA-3.33%2F4.0_(Honors)-e94560?style=for-the-badge" />&nbsp;
+  <img src="https://img.shields.io/badge/GPA-3.85%2F4.0_(Honors)-e94560?style=for-the-badge" />&nbsp;
   <img src="https://img.shields.io/badge/100%2B_Credits-Completed-0f3460?style=for-the-badge" />&nbsp;
   <img src="https://img.shields.io/badge/20%2B_Lab_Courses-Score_A_(9.0--10.0)-16213e?style=for-the-badge" />&nbsp;
   <img src="https://img.shields.io/badge/Focus-Network_Security-1a1a2e?style=for-the-badge" />
@@ -341,7 +341,7 @@ graph TD
 | **QuickShare PWA** | HTML/JS, WebRTC | Cross-Platform File Transfer | 🔵 Building |
 | **Blockchain Security Lab** | Solidity, HTML5 | Interactive Vulnerability Simulator | 🔵 Building |
 | **OMEGA System** | React, Node.js | Contest Management Platform | 🟢 Active |
-| **HUTECH Landing Page** | HTML, CSS, JS | Apple-Premium UI Design | ✅ Complete |
+| **Premium Landing Page** | HTML, CSS, JS | Apple-Premium UI Design | ✅ Complete |
 
 </details>
 
