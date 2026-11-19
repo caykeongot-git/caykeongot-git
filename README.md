@@ -24,7 +24,7 @@
 
 ```bash
 $ moshi --status
-Identity : Moshi (3rd-year IT Student · Cyber Security)
+Identity : Moshi (4th-year IT Student · Cyber Security)
 Focus    : Offensive Security · Vulnerability Research · Exploit Development
 Mindset  : Understand systems deeply to break them, then build them back stronger.
 ```
